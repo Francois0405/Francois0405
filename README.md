@@ -1,24 +1,54 @@
-<h1 align="center">Hi 👋, I'm François</h1>
-<h3 align="center">A passionate dev from around the world constantly learning and seeking emerging opportunities</h3>
+<h1 align="center">François</h1>
 
-- 🧑‍🎓 Student of Autonomous University of Barcelona | < BE in Computer Engineering > | < 42 Barcelona Student >
+<p align="center"><strong>Computer Engineering Student @ UAB</strong></p>
+<p align="center">Software Engineering · Systems · Applied AI · Robotics</p>
 
-- 🔭 I’m currently working on [Points Counter](https://github.com/IF-Enterprise/Points-Counter)
+---
 
-- 🌱 I’m currently learning **Java, Kotlin, Pure & Applied Mathematics, Algorithms and Multi-platform apps**
+## About Me
 
-- 📫 How to reach me **fliraud-@student.42barcelona.com**
+Computer Engineering student at the Autonomous University of Barcelona (UAB) and student at 42 Barcelona. I am interested in building software across systems, graphics, mobile, applied AI, and robotics.
 
+## Current Focus
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/francois-liraud" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="francois-liraud" height="30" width="40" /></a>
-</p>
+- C++20 and 3D graphics with [EscapeTheUAB](https://github.com/Francois0405/EscapeTheUAB).
+- Android and direct Bluetooth messaging with [MIRDA](https://github.com/Francois0405/hackupc2025_Java).
+- Route and truck-load optimization with [Damm Smart Truck](https://github.com/Francois0405/LosCaptcha_InterHack).
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+## Featured Projects
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=francois0405&show_icons=true&locale=en&layout=compact" alt="francois0405" /></p>
+<!-- profile-readme-cards:projects:start -->
+<p align="center"><a href="https://github.com/Francois0405/EscapeTheUAB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-readme-cards/projects/escapetheuab-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/profile-readme-cards/projects/escapetheuab-light.svg"/><img src="assets/profile-readme-cards/projects/escapetheuab-light.svg" width="640" alt="EscapeTheUAB: Academic 3D visualization project built with C++20, OpenGL, and CMake."/></picture></a></p>
+<p align="center"><a href="https://github.com/Francois0405/hackupc2025_Java"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-readme-cards/projects/mirda-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/profile-readme-cards/projects/mirda-light.svg"/><img src="assets/profile-readme-cards/projects/mirda-light.svg" width="640" alt="MIRDA: Android prototype for short-range, two-phone messaging over Bluetooth Classic RFCOMM."/></picture></a></p>
+<p align="center"><a href="https://github.com/Francois0405/LosCaptcha_InterHack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-readme-cards/projects/damm-smart-truck-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/profile-readme-cards/projects/damm-smart-truck-light.svg"/><img src="assets/profile-readme-cards/projects/damm-smart-truck-light.svg" width="640" alt="Damm Smart Truck: Logistics MVP coordinating delivery routes, Gemini-assisted operations, and truck-load planning."/></picture></a></p>
+<p align="center"><a href="https://github.com/Francois0405/FME-Datathon2025"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-readme-cards/projects/fme-datathon-2025-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/profile-readme-cards/projects/fme-datathon-2025-light.svg"/><img src="assets/profile-readme-cards/projects/fme-datathon-2025-light.svg" width="640" alt="FME Datathon 2025: Machine-learning project using a Random Forest model and SHAP explainability."/></picture></a></p>
+<p align="center"><a href="https://github.com/Francois0405/FraGit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-readme-cards/projects/fragit-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/profile-readme-cards/projects/fragit-light.svg"/><img src="assets/profile-readme-cards/projects/fragit-light.svg" width="640" alt="FraGit: Educational Git implementation exploring objects, trees, commits, the index, and references."/></picture></a></p>
+<!-- profile-readme-cards:projects:end -->
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=francois0405&show_icons=true&locale=en" alt="francois0405" /></p>
+## Technologies
 
+<p align="center"><strong>Languages</strong><br/>C++20 · C · Python · Java · Kotlin</p>
+<p align="center"><strong>Systems & Graphics</strong><br/>OpenGL · CMake · Git internals</p>
+<p align="center"><strong>Mobile & Connectivity</strong><br/>Android · Bluetooth Classic · RFCOMM</p>
+<p align="center"><strong>Data & Applied AI</strong><br/>Random Forest · SHAP · OR-Tools · OSRM · Gemini</p>
+<p align="center"><strong>Web & Storage</strong><br/>Django · MongoDB · HTML · CSS · JavaScript · Bootstrap · Leaflet</p>
+
+## Leadership & Community
+
+- **UAB THE HACK! 2025** — leadership and contribution to the campus Wi-Fi data-analysis initiative. [Project repository](https://github.com/Francois0405/UAB_TheHack2025)
+- **MEMEnginy** — community involvement.
+
+## Selected Work
+
+- [AJU Robotics](https://github.com/Francois0405/AJU_Robotics)
+- [FBI Content Blocker](https://github.com/Francois0405/fbi-blocker-extension)
+- [Checkers](https://github.com/Francois0405/Checkers)
+- [gnl_tests](https://github.com/Francois0405/gnl_tests)
+
+## Connect
+
+[LinkedIn](https://linkedin.com/in/francois-liraud)
+
+---
+
+*Project cards generated with [Modern GitHub Profile README](https://github.com/itsCarlosDev/modern-github-profile-readme), licensed under MIT; the card layout is adapted from [itsCarlosDev/itsCarlosDev](https://github.com/itsCarlosDev/itsCarlosDev). See the [license notice](CARD-TEMPLATE-LICENSE.txt).*
